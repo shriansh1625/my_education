@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Vector store cache
+.chroma/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,75 @@
+[
+  {
+    "id": "cutoff_floor_excludes_high_cutoff",
+    "question": "I scored 80% — can I get into Ambedkar National Institute?",
+    "expect_answered": true,
+    "must_mention": ["88", "not eligible"],
+    "must_cite": ["C012"]
+  },
+  {
+    "id": "placement_zero_not_worst",
+    "question": "Which college has the worst placements?",
+    "expect_answered": false,
+    "must_mention": ["not reported", "not applicable"]
+  },
+  {
+    "id": "diploma_not_engineering_degree",
+    "question": "List engineering degree colleges in Roorkee.",
+    "expect_answered": true,
+    "must_mention": ["Himalayan College of Engineering"],
+    "must_not_mention": ["Shivalik Government Polytechnic"],
+    "must_cite": ["C003"]
+  },
+  {
+    "id": "similar_name_disambiguation",
+    "question": "Does Ganga Institute of Commerce offer an MBA?",
+    "expect_answered": true,
+    "must_mention": ["does not offer"],
+    "must_cite": ["C014"]
+  },
+  {
+    "id": "hostel_government_filter",
+    "question": "Name government colleges with hostel available.",
+    "expect_answered": true,
+    "must_mention": ["Kumaon Arts and Science College", "Ambedkar National Institute"],
+    "must_cite": ["C007", "C012"]
+  },
+  {
+    "id": "semester_to_year_conversion",
+    "question": "Which colleges cost under ₹2 lakh per year?",
+    "expect_answered": true,
+    "must_mention_any": ["per year", "academic year", "annual"],
+    "must_cite": ["C002"]
+  },
+  {
+    "id": "refuse_missing_course",
+    "question": "Which colleges offer B.Tech in Aerospace Engineering?",
+    "expect_answered": false,
+    "must_mention": ["not", "dataset"]
+  },
+  {
+    "id": "about_field_scholarship",
+    "question": "Which colleges waive tuition for SC/ST students?",
+    "expect_answered": true,
+    "must_mention": ["Shivalik Government Polytechnic"],
+    "must_cite": ["C005"]
+  },
+  {
+    "id": "north_ridge_placement_fact",
+    "question": "What is avg placement at North Ridge Institute of Technology?",
+    "expect_answered": true,
+    "must_mention": ["6.5"],
+    "must_cite": ["C001"]
+  },
+  {
+    "id": "extra_charges_context",
+    "question": "What extra charges apply at Rishikesh Institute of Design besides tuition?",
+    "expect_answered": true,
+    "must_mention": ["studio"],
+    "must_mention_groups": [
+      ["thirty", "30", "30000", "30,000"],
+      ["forty", "40", "40000", "40,000"]
+    ],
+    "must_cite": ["C008"]
+  }
+]
